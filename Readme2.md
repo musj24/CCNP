@@ -278,6 +278,31 @@ network switching and forwarding - packet forwading
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/12caad72-45f0-4a2c-bedb-41e65b8d3b96" />
 
 
+------------------------------------------------------------
+# Multicast
+-----------------------------------------------------------
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6c5f2fce-d1a2-404b-b5ae-8708b12ced5d" />
+
+- 유니캐스트 통신
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4a7e9e29-680e-443c-82f1-4091016c39fb" />
+
+- 브로드캐스트 통신
+  - 문제점
+    - direct broadcast 기능을 활성화 해야 함
+    - 수신을 원하지 않는 호스트가, 패킷을 수신 받고 삭제하는 작업을 거쳐야함
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/01531194-94ba-4094-9079-515108456d49" />
+
+- 멀티캐스트 통신
+  - 브로드캐스트 처럼, 모든 호스트가 수신을 받는것이 기본 동작
+  - 수신을 원하지 않는 호스트는, L2단에서 패킷을 버린다
+  - IGMP snooping을 이용하면, 수신하고자 하는 호스트 (그룹 가입자)에게만 스트림 전송이 가능하다.
+ 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2be8a708-0af8-41b8-9509-2077dac1e8e8" />
+
+
 
 
 
