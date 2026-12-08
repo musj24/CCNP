@@ -306,7 +306,10 @@ network switching and forwarding - packet forwading
 
 <img width="959" height="541" alt="image" src="https://github.com/user-attachments/assets/73336d63-4a39-4ba4-89c0-27300afe9927" />
 
-- GLOP block
+<img width="1919" height="941" alt="image" src="https://github.com/user-attachments/assets/03089e18-71f8-4135-aeca-364f2694856f" />
+
+<img width="1919" height="940" alt="image" src="https://github.com/user-attachments/assets/63d209bb-5803-4b6c-bc42-2f40f9c16acb" />
+
 
 
 
