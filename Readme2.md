@@ -310,6 +310,7 @@ network switching and forwarding - packet forwading
 
 <img width="1919" height="940" alt="image" src="https://github.com/user-attachments/assets/63d209bb-5803-4b6c-bc42-2f40f9c16acb" />
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b3aa91cf-9298-447b-a089-e506d8dbcab6" />
 
 
 
