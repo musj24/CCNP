@@ -312,6 +312,9 @@ network switching and forwarding - packet forwading
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b3aa91cf-9298-447b-a089-e506d8dbcab6" />
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/647fe0e7-0a24-4220-a9ac-ec9266905fcf" />
+
+ - igmp querier
 
 
 
