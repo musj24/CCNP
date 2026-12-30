@@ -322,6 +322,7 @@ network switching and forwarding - packet forwading
 
 <img width="1919" height="938" alt="image" src="https://github.com/user-attachments/assets/d7c332ec-d4d1-426f-89db-577ee8544800" />
 
+<img width="1919" height="938" alt="image" src="https://github.com/user-attachments/assets/3852b338-90b2-4797-a4dd-7269c80bc5a3" />
 
 
 
