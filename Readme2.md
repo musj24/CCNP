@@ -324,10 +324,15 @@ network switching and forwarding - packet forwading
 
 <img width="1919" height="938" alt="image" src="https://github.com/user-attachments/assets/3852b338-90b2-4797-a4dd-7269c80bc5a3" />
 
+<img width="1919" height="936" alt="image" src="https://github.com/user-attachments/assets/90e6a87e-4944-4bb1-ab74-047bdd94ea17" />
 
+<img width="1919" height="937" alt="image" src="https://github.com/user-attachments/assets/f2da5670-a1ec-4a8d-8b2e-d97286b7a140" />
 
+<img width="1919" height="939" alt="image" src="https://github.com/user-attachments/assets/060dd0b1-e4f4-4a6a-ad86-286211d8c6ad" />
 
+<img width="1919" height="938" alt="image" src="https://github.com/user-attachments/assets/0c77f301-0c04-4de9-b5aa-a17fdbeaf11e" />
 
+<img width="1919" height="936" alt="image" src="https://github.com/user-attachments/assets/b43c8fab-4f10-4f0b-99f7-c9b7da53a5b7" />
 
 
 
